@@ -22,7 +22,7 @@
 <h2><img width="856" height="500" alt="fc3c38766da1f5684b4e4d18634e2072" src="https://github.com/user-attachments/assets/cc48df71-bf47-43b1-a81c-5c85f42da1c8" /><h2>
 
 
-<a <a <a <a href="https://open.spotify.com/user/31apuhyjle43vjhxknyymrmop7va">
+ href="https://open.spotify.com/user/31apuhyjle43vjhxknyymrmop7va">
   <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31apuhyjle43vjhxknyymrmop7va&amp;count=3&amp;width=1000&amp;now_playing=0&amp;profile=off" alt="Spotify recently played" width="1000" />
 </a>
 
