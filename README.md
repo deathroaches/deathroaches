@@ -20,6 +20,8 @@
 </div>
 
 <h2><img width="856" height="500" alt="giphy" src="https://github.com/user-attachments/assets/d1f37392-4576-4283-9eed-a5fb81c2e9d6"/><h2>
+  <img width="300" height="300" alt="ec7ff2b422fef7ac7a68da009e30abd5" src="https://github.com/user-attachments/assets/6a2cc0c5-cb0f-4232-bef7-5302a68a7fd7" />
+
 <a <a <a <a href="https://open.spotify.com/user/31apuhyjle43vjhxknyymrmop7va">
   <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31apuhyjle43vjhxknyymrmop7va&amp;count=3&amp;width=1000&amp;now_playing=0&amp;profile=off" alt="Spotify recently played" width="1000" />
 </a>
