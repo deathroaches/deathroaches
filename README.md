@@ -19,7 +19,7 @@
 </table>
 </div>
 
-<h2><img width="856" height="500" alt="giphy" src="https://github.com/user-attachments/assets/d1f37392-4576-4283-9eed-a5fb81c2e9d6"/><h2>
+<h2><img width="564" height="512" alt="fc3c38766da1f5684b4e4d18634e2072" src="https://github.com/user-attachments/assets/cc48df71-bf47-43b1-a81c-5c85f42da1c8" /><h2>
   <img width="300" height="300" alt="ec7ff2b422fef7ac7a68da009e30abd5" src="https://github.com/user-attachments/assets/6a2cc0c5-cb0f-4232-bef7-5302a68a7fd7" />
 
 <a <a <a <a href="https://open.spotify.com/user/31apuhyjle43vjhxknyymrmop7va">
