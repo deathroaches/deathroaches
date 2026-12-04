@@ -32,7 +32,6 @@
 
 
 
-
-  [<img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31apuhyjle43vjhxknyymrmop7va&amp;count=3&amp;width=1000&amp;now_playing=0&amp;profile=off" alt="Spotify recently played" width="1000" />
+<a href="https://open.spotify.com/user/31apuhyjle43vjhxknyymrmop7va">
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31apuhyjle43vjhxknyymrmop7va&amp;count=3&amp;width=570&amp;logo=0&amp;progress=0&amp;profile=off&amp;username=off" alt="Spotify recently played" width="570" />
 </a>
-](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31apuhyjle43vjhxknyymrmop7va&count=3&width=570&logo=0&progress=0&profile=off&username=off)
