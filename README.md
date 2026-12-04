@@ -30,7 +30,6 @@
 </table>
 </div>
 
-<h2><img width="856" height="500" alt="fc3c38766da1f5684b4e4d18634e2072" src="https://github.com/user-attachments/assets/cc48df71-bf47-43b1-a81c-5c85f42da1c8" /><h2>
 
 
 
