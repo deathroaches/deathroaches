@@ -14,6 +14,7 @@
 </td>
 <td width="36%" valign="middle" align="center">
 
+<div align="centre">
 <img width="204" height="260" alt="pony-town-draco , c+h , &#39; sign tree🎄!-trot-blinking-padded-toy491-4x (1)" src="https://github.com/user-attachments/assets/f349d329-d80f-43ca-a6e2-222027773322" />
 
 
