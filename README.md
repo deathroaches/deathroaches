@@ -11,7 +11,9 @@
 <p><strong>byi: understand if you think you're highkey a really sensitive person, its best not to int with me since i can be a bit mean and i also engage in dark themes („^ ⤙ ^„) im also not the person to go to if you need to vent please dont do that out of nowhere ill have no clue what to do or say most of the time !! i might just end up being dry and make u upset even more by accident [giggles..]</strong></p>
 <p><sub>@ann1hilation has #rosefarts >.<</sub></p>
 <a href="https://www.tiktok.com/@deathroaches">click here for my tiktok !</a> (i moot sometimes just ask)
-</td>
+
+<div align="center">  
+<h2><img width="601" height="16" alt="883x70" src="https://github.com/user-attachments/assets/5032e4b2-0b91-4428-966b-834c6630cff9" /></h2>
 <td width="36%" valign="middle" align="center">
 
 </tr>
